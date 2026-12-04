@@ -1,0 +1,3 @@
+EventID=11 TargetFilename="*lab.ps1"
+| table _time Image TargetFilename User
+| sort -_time
