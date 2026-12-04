@@ -116,6 +116,12 @@ The complete investigation report is available as [a PDF in the repository root]
 
 ---
 
+## Reproducing the Lab
+
+See the [lab guide](docs/REPRODUCING.md) for ingestion assumptions and instructions. The `samples/` records are synthetic examples, not raw telemetry from the report.
+
+---
+
 ## Report Screenshots
 
 Selected Splunk result views from the report:
@@ -136,6 +142,11 @@ Selected Splunk result views from the report:
 .
 ├── README.md
 ├── Splunk_Windows_Authentication_Investigation.pdf
+├── docs/
+│   └── REPRODUCING.md
+├── samples/
+│   ├── windows-security-events.jsonl
+│   └── sysmon-events.jsonl
 ├── images/
 │   ├── authentication-events.png
 │   ├── account-management.png

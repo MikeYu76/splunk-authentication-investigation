@@ -1,0 +1,4 @@
+{"timestamp":"2026-12-02T19:19:31Z","is_synthetic":true,"EventCode":4720,"Account_Name":"splunkadmin","Target_Account":"soclab","Group_Name":"-","ComputerName":"WIN-LAB-01"}
+{"timestamp":"2026-12-02T19:21:47Z","is_synthetic":true,"EventCode":4732,"Account_Name":"splunkadmin","Target_Account":"soclab","Group_Name":"Administrators","ComputerName":"WIN-LAB-01"}
+{"timestamp":"2026-12-02T20:20:56Z","is_synthetic":true,"EventCode":4624,"Account_Name":"splunkadmin","Logon_Type":2,"ComputerName":"WIN-LAB-01","Source_Network_Address":"127.0.0.1"}
+{"timestamp":"2026-12-02T20:24:10Z","is_synthetic":true,"EventCode":4625,"Account_Name":"analyst-temp","Logon_Type":3,"ComputerName":"WIN-LAB-01","Source_Network_Address":"192.0.2.25","Failure_Reason":"Unknown user name or bad password","Status":"0xC000006D","SubStatus":"0xC0000064"}
