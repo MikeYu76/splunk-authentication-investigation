@@ -112,12 +112,21 @@ The investigation verified:
 
 ## Report
 
-The complete investigation report is available in the **report** directory.
+The complete investigation report is available as [a PDF in the repository root](Splunk_Windows_Authentication_Investigation.pdf).
 
-```text
-report/
-└── Windows_Authentication_Endpoint_Investigation.pdf
-```
+---
+
+## Report Screenshots
+
+Selected Splunk result views from the report:
+
+| Authentication events | Account management |
+| --- | --- |
+| ![Successful Windows logon events](images/authentication-events.png) | ![Account creation and group membership events](images/account-management.png) |
+
+| Endpoint commands | File creation |
+| --- | --- |
+| ![Sysmon process creation results](images/endpoint-commands.png) | ![PowerShell script file creation event](images/file-creation.png) |
 
 ---
 
@@ -126,9 +135,12 @@ report/
 ```text
 .
 ├── README.md
-├── report/
-│   └── Windows_Authentication_Endpoint_Investigation.pdf
+├── Splunk_Windows_Authentication_Investigation.pdf
 ├── images/
+│   ├── authentication-events.png
+│   ├── account-management.png
+│   ├── endpoint-commands.png
+│   └── file-creation.png
 ├── spl/
 └── LICENSE
 ```
