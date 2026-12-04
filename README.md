@@ -1,2 +1,142 @@
-# splunk-authentication-investigation
-Windows authentication and endpoint activity investigation using Splunk Enterprise, Sysmon, Windows Security Events, SPL, and MITRE ATT&amp;CK.
+# Windows Authentication & Endpoint Activity Investigation
+
+A Security Operations Center (SOC) investigation demonstrating Windows authentication analysis, account lifecycle reconstruction, endpoint activity monitoring, timeline correlation, and MITRE ATT&CK mapping using Splunk Enterprise and Sysmon.
+
+---
+
+## Overview
+
+This project documents the investigation of a newly created Windows administrator account within a controlled Windows 11 laboratory environment. Windows Security Events and Sysmon telemetry were analyzed using Splunk Enterprise to reconstruct administrative activity, validate legitimate behavior, and demonstrate practical SOC investigation techniques.
+
+The investigation correlates authentication events, account management activity, process creation, and file creation into a unified investigation timeline while mapping observed behavior to the MITRE ATT&CK framework.
+
+---
+
+## Objectives
+
+- Analyze Windows authentication activity using Windows Security Event Logs.
+- Verify user account creation and administrative privilege assignment.
+- Investigate endpoint process and file creation activity using Sysmon.
+- Correlate multiple log sources to reconstruct a complete investigation timeline.
+- Map observed activity to the MITRE ATT&CK framework.
+
+---
+
+## Lab Environment
+
+| Component | Technology |
+|-----------|------------|
+| Operating System | Windows 11 |
+| SIEM | Splunk Enterprise |
+| Endpoint Telemetry | Sysmon |
+| Log Sources | Windows Security Logs, Sysmon |
+| Query Language | SPL (Search Processing Language) |
+
+---
+
+## Investigation Workflow
+
+```text
+Authentication Analysis
+        ↓
+Account Lifecycle Investigation
+        ↓
+Endpoint Activity Analysis
+        ↓
+File Creation Activity Analysis
+        ↓
+Timeline Correlation
+        ↓
+MITRE ATT&CK Mapping
+```
+
+---
+
+## Investigation Summary
+
+The investigation reconstructed the complete lifecycle of a newly created Windows administrator account by correlating Windows Security Events and Sysmon telemetry.
+
+The investigation verified:
+
+- Successful and failed authentication attempts
+- User account creation
+- Administrator group membership assignment
+- Process execution (`whoami`, `hostname`, and `ipconfig`)
+- PowerShell script file creation (`lab.ps1`)
+- Investigation timeline reconstruction
+- MITRE ATT&CK technique mapping
+
+---
+
+## Windows Events Investigated
+
+| Event ID | Description |
+|-----------|-------------|
+| 4624 | Successful Logon |
+| 4625 | Failed Logon |
+| 4720 | User Account Created |
+| 4732 | Added to Local Administrators Group |
+| Sysmon Event ID 1 | Process Creation |
+| Sysmon Event ID 11 | File Creation |
+
+---
+
+## MITRE ATT&CK Mapping
+
+| Technique | Technique ID |
+|-----------|--------------|
+| Valid Accounts | T1078 |
+| Account Manipulation | T1098 |
+| System Owner/User Discovery | T1033 |
+| System Information Discovery | T1082 |
+| System Network Configuration Discovery | T1016 |
+
+---
+
+## Skills Demonstrated
+
+- Splunk Enterprise
+- Search Processing Language (SPL)
+- Windows Event Log Analysis
+- Sysmon Analysis
+- Authentication Investigation
+- Account Management Investigation
+- Process Creation Analysis
+- File Creation Monitoring
+- Security Event Correlation
+- Timeline Reconstruction
+- MITRE ATT&CK Mapping
+- Security Operations Center (SOC) Investigation
+
+---
+
+## Report
+
+The complete investigation report is available in the **report** directory.
+
+```text
+report/
+└── Windows_Authentication_Endpoint_Investigation.pdf
+```
+
+---
+
+## Repository Structure
+
+```text
+.
+├── README.md
+├── report/
+│   └── Windows_Authentication_Endpoint_Investigation.pdf
+├── images/
+├── spl/
+└── LICENSE
+```
+
+---
+
+## Author
+
+**Jung Yu**
+
+Cybersecurity Portfolio Project
