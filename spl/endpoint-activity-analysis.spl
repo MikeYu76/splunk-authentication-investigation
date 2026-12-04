@@ -1,0 +1,4 @@
+EventID=1 User="*soclab*"
+| search CommandLine="*whoami*" OR CommandLine="*hostname*" OR CommandLine="*ipconfig*"
+| table _time Image CommandLine ParentImage User
+| sort -_time
