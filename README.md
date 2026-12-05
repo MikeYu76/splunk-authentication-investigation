@@ -68,6 +68,16 @@ The investigation verified:
 
 ---
 
+## Key Findings
+
+- Created local administrator account (`soclab`)
+- Added the account to the local Administrators group
+- Verified successful interactive logon
+- Observed host enumeration commands (`whoami`, `hostname`, `ipconfig`)
+- Confirmed PowerShell script creation (`lab.ps1`)
+
+---
+
 ## Windows Events Investigated
 
 | Event ID | Description |
@@ -113,6 +123,12 @@ The investigation verified:
 ## Report
 
 The complete investigation report is available as [a PDF in the repository root](Splunk_Windows_Authentication_Investigation.pdf).
+
+---
+
+## Disclaimer
+
+This project was completed in a controlled Windows 11 laboratory environment using synthetic or lab-generated activity for educational and portfolio purposes.
 
 ---
 
